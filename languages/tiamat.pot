@@ -1,0 +1,541 @@
+# Copyright (C) 2026 Butiá Labs
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Tiamat 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tiamat\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-12T04:59:45+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: tiamat\n"
+
+#. Plugin Name of the plugin
+#: tiamat.php
+#: src/Admin/Menu.php:61
+#: src/Admin/SettingsPage.php:49
+msgid "Tiamat"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: tiamat.php
+msgid "https://github.com/butialabs/tiamat"
+msgstr ""
+
+#. Description of the plugin
+#: tiamat.php
+msgid "Serves every image on the site through a Tiamat server: thumbnails, post content, srcset and the URLs page builders print."
+msgstr ""
+
+#. Author of the plugin
+#: tiamat.php
+msgid "Butiá Labs"
+msgstr ""
+
+#. Author URI of the plugin
+#: tiamat.php
+msgid "https://butialabs.com"
+msgstr ""
+
+#. translators: %s: mode, e.g. "Whole page".
+#: src/Admin/AdminBar.php:47
+#, php-format
+msgid "Tiamat: %s"
+msgstr ""
+
+#: src/Admin/AdminBar.php:56
+#: src/Admin/MetaBox.php:42
+#: src/Admin/SettingsPage.php:343
+#: src/Admin/SettingsPage.php:415
+msgid "Use the site setting"
+msgstr ""
+
+#: src/Admin/AdminBar.php:72
+msgid "Show converted images"
+msgstr ""
+
+#: src/Admin/AdminBar.php:72
+msgid "Show original images"
+msgstr ""
+
+#: src/Admin/AdminBar.php:102
+msgid "You are not allowed to change this page."
+msgstr ""
+
+#: src/Admin/Labels.php:23
+msgid "Whole page"
+msgstr ""
+
+#: src/Admin/Labels.php:24
+msgid "WordPress images only"
+msgstr ""
+
+#: src/Admin/Labels.php:25
+msgid "Off"
+msgstr ""
+
+#: src/Admin/Menu.php:80
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Menu.php:161
+msgid "Keys must be hexadecimal, exactly as \"tiamat genkey\" prints them. Nothing was saved."
+msgstr ""
+
+#: src/Admin/Menu.php:180
+msgid "To encrypt paths, fill in the encryption key too."
+msgstr ""
+
+#: src/Admin/Menu.php:198
+msgid "Disconnected. The site is showing its original images."
+msgstr ""
+
+#: src/Admin/Menu.php:204
+msgid "Every image has a new URL. Clear your page cache so visitors get them."
+msgstr ""
+
+#: src/Admin/Menu.php:220
+msgid "You are not allowed to manage Tiamat."
+msgstr ""
+
+#: src/Admin/MetaBox.php:31
+msgid "Tiamat images"
+msgstr ""
+
+#: src/Admin/MetaBox.php:41
+msgid "Convert on this page"
+msgstr ""
+
+#. translators: %s: mode, e.g. "Whole page".
+#: src/Admin/MetaBox.php:52
+#, php-format
+msgid "In use now: %s."
+msgstr ""
+
+#. translators: 1: mode, e.g. "Whole page", 2: page builder name.
+#: src/Admin/MetaBox.php:54
+#, php-format
+msgid "In use now: %1$s. Made with %2$s."
+msgstr ""
+
+#. translators: %s: list of plugin names.
+#: src/Admin/Notices.php:56
+#, php-format
+msgid "These plugins also change image URLs: %s. Keep only one of them active."
+msgstr ""
+
+#: src/Admin/Notices.php:68
+msgid "Tiamat is configured but the connection was not tested, so the site is showing its original images."
+msgstr ""
+
+#: src/Admin/Notices.php:70
+msgid "Test it"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:36
+msgid "Connection"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:37
+msgid "Images"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:38
+msgid "Coverage"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:39
+msgid "Pages"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:50
+msgid "Settings sections"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:77
+msgid "Address"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:85
+msgid "One of the \"hosts\" of this site in tiamat.yaml, with its path prefix if it has one."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:89
+msgid "Key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:89
+msgid "Printed by \"tiamat genkey\"."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:90
+msgid "Salt"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:92
+msgid "Signature"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:93
+msgid "Do not sign the URLs"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:94
+msgid "Only for tests, on a server with allow_unsigned. Anyone could ask it for any size."
+msgstr ""
+
+#. translators: %s: folder on the server.
+#: src/Admin/SettingsPage.php:101
+#, php-format
+msgid "Uploads folder (%s)"
+msgstr ""
+
+#. translators: %s: folder on the server.
+#: src/Admin/SettingsPage.php:103
+#, php-format
+msgid "Site root (%s), to include images of themes and plugins"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:104
+msgid "Uploads, under another path in the source:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:107
+msgid "What Tiamat reads"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:119
+msgid "Path of uploads inside the source"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:122
+msgid "Must point to the same folder, bucket or address as \"source\" in tiamat.yaml."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:125
+msgid "Encrypted paths"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:126
+msgid "Hide file names in the URLs"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:127
+msgid "Needs the encryption key below, also set in tiamat.yaml."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:130
+msgid "Encryption key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:132
+msgid "Save and test"
+msgstr ""
+
+#. translators: %s: address of the Tiamat server.
+#: src/Admin/SettingsPage.php:144
+#, php-format
+msgid "Connected to %s."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:146
+msgid "The connection was not tested since it last changed. The site is showing its original images."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:148
+msgid "Not connected. The site is showing its original images."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:152
+msgid "TIAMAT_DISABLE is on, so nothing is converted."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:157
+#: src/Admin/SettingsPage.php:285
+msgid "Tools"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:160
+#: src/Admin/SettingsPage.php:162
+msgid "Test connection"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:163
+msgid "Asks Tiamat for the newest image in the library. Pages are converted only after a successful test."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:167
+msgid "Disconnect"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:169
+msgid "Disconnect and delete the stored keys"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:201
+#: src/Admin/SettingsPage.php:206
+msgid "Example for tiamat.yaml"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:202
+msgid "For a Tiamat server on the same machine. With Docker, use the path inside the container."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:215
+msgid "Format"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:221
+msgid "Automatic, the best each browser accepts"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:229
+msgid "Automatic needs a CDN that respects \"Vary: Accept\". Cloudflare needs an extra rule: see docs/cloudflare.md in the Tiamat repository."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:232
+msgid "Quality"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:234
+msgid "1 to 100. Use 0 for the quality set on the server, which can differ per format."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:237
+msgid "Crops"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:243
+msgid "As set on the server"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:244
+msgid "Centre"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:245
+msgid "Most interesting area"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:246
+msgid "Faces"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:249
+msgid "For sizes that cut the image at the centre. Sizes registered with a position, such as top left, keep it."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:252
+msgid "Largest width"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:254
+msgid "Limit in pixels for full size images. Use 0 for no limit."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:257
+msgid "Responsive images"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:258
+msgid "Offer several widths of each image (srcset)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:261
+msgid "File types"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:273
+msgid "Tiamat removes scripts and external references from SVG files, which can change how some of them look."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:276
+msgid "Sizes on disk"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:277
+msgid "For new uploads, create only the thumbnail and medium sizes"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:278
+msgid "Saves space and upload time. Existing files are not touched. If you stop using Tiamat, run \"wp media regenerate --only-missing\": until then WordPress shows full size images in place of the missing sizes."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:287
+msgid "Renew URLs"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:289
+msgid "Renew every image URL"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:290
+msgid "A replaced image gets a new URL on its own. Use this after changing many files outside WordPress, such as over FTP: the CDN will fetch every image again."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:302
+msgid "Everything below, plus image URLs printed by page builders, theme templates, inline CSS, lazy load attributes, social tags and JSON-LD."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:303
+msgid "Featured images, galleries and images in post content. Use it when a plugin breaks with the whole page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:304
+msgid "The site shows its original images."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:307
+#: src/Admin/SettingsPage.php:399
+msgid "Convert"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:323
+msgid "Links to images, such as the ones a lightbox opens"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:324
+msgid "Feeds"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:325
+msgid "Image URLs inside inline scripts"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:326
+msgid "CSS files that page builders write in the uploads folder"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:327
+msgid "REST API, for sites with a separate front end. Editors always get the original URLs"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:330
+msgid "Also convert"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:340
+msgid "Page builders"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:346
+msgid "Applies to pages made with each builder. Their editors always show the original images."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:349
+msgid "Rules by address"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:355
+msgid "One per line: a path, an equals sign and full, filters or off. An asterisk stands for anything. The first match wins, and a choice made on the page itself comes before any rule."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:358
+msgid "Toolbar"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:359
+msgid "Show a switch for the current page in the toolbar"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:362
+msgid "Uninstall"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:363
+msgid "Delete settings, keys and page choices when the plugin is deleted"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:389
+msgid "Pages that do not follow the site setting. Change it in the editor or in the toolbar while visiting the page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:392
+msgid "No page has its own choice."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:398
+msgid "Page"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:400
+msgid "Page builder"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:401
+msgid "Action"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:406
+msgid "(no title)"
+msgstr ""
+
+#. translators: %s: constant name.
+#: src/Admin/SettingsPage.php:456
+#, php-format
+msgid "Leave blank to keep the current one. Can also be set as %s in wp-config.php or in the environment."
+msgstr ""
+
+#. translators: %s: constant name.
+#: src/Admin/SettingsPage.php:474
+#, php-format
+msgid "Set by %s in wp-config.php or in the environment."
+msgstr ""
+
+#: src/Connection.php:42
+msgid "Fill in the address, the key and the salt first."
+msgstr ""
+
+#: src/Connection.php:49
+msgid "The media library has no image to test with. Upload a JPEG or PNG and test again."
+msgstr ""
+
+#. translators: %s: path of the image used in the test.
+#: src/Connection.php:66
+#, php-format
+msgid "Connected. Tiamat read and resized %s."
+msgstr ""
+
+#. translators: %s: network error.
+#: src/Connection.php:87
+#, php-format
+msgid "Could not reach Tiamat: %s"
+msgstr ""
+
+#: src/Connection.php:100
+msgid "Something answered at this address, but it is not Tiamat. Check the address and the path prefix."
+msgstr ""
+
+#. translators: %s: answer from the server.
+#: src/Connection.php:103
+#, php-format
+msgid "Tiamat refused the options (%s). This plugin asks for many sizes, so the site in tiamat.yaml cannot use only_presets or allowed_sizes."
+msgstr ""
+
+#: src/Connection.php:106
+msgid "Tiamat refused the signature. Check the key and the salt."
+msgstr ""
+
+#: src/Connection.php:107
+msgid "Tiamat did not find the image. Check that the address is in \"hosts\" in tiamat.yaml and that the source folder matches the one chosen here."
+msgstr ""
+
+#: src/Connection.php:108
+msgid "Tiamat is not allowed to read the source: it is on a private network or redirects to another host. See allow_private_networks in tiamat.yaml."
+msgstr ""
+
+#. translators: 1: HTTP status, 2: answer from the server.
+#: src/Connection.php:111
+#, php-format
+msgid "Tiamat answered with status %1$d: %2$s"
+msgstr ""
+
+#. translators: 1: required PHP version, 2: required ClassicPress version, 3: required WordPress version, 4: running PHP version, 5: platform name (ClassicPress or WordPress), 6: running platform version
+#: tiamat.php:56
+#, php-format
+msgid "Tiamat requires PHP %1$s and ClassicPress %2$s or WordPress %3$s or newer. This site runs PHP %4$s and %5$s %6$s, so the plugin is idle."
+msgstr ""

@@ -1,0 +1,33 @@
+name: Deploy to WordPress.org
+
+on:
+  push:
+    tags: ['[0-9]+.[0-9]+.[0-9]+', 'v[0-9]+.[0-9]+.[0-9]+']
+
+concurrency:
+  group: wordpress-production
+  cancel-in-progress: false
+
+jobs:
+  ci:
+    uses: ./.github/workflows/php-lint.yml
+  deploy:
+    needs: ci
+    environment: production
+    name: Deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check version matches tag
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          grep -q "^ \* Version: *${TAG}$" tiamat.php || { echo "tiamat.php Version != ${TAG}"; exit 1; }
+          grep -q "^Stable tag: ${TAG}$" readme.txt || { echo "readme.txt Stable tag != ${TAG}"; exit 1; }
+
+      - name: WordPress Plugin Deploy
+        uses: 10up/action-wordpress-plugin-deploy@stable
+        env:
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SLUG: tiamat
