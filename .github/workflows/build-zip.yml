@@ -4,6 +4,13 @@ on:
   push:
     tags: ['[0-9]+.[0-9]+.[0-9]+', 'v[0-9]+.[0-9]+.[0-9]+']
   workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Existing tag to build and attach tiamat.zip to (e.g. 1.0.0)'
+        required: true
+
+permissions:
+  contents: write
 
 jobs:
   ci:
@@ -12,12 +19,26 @@ jobs:
     needs: ci
     name: Build Zip
     runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v7
-
-      - name: WordPress Plugin Build Zip
-        uses: 10up/action-wordpress-plugin-build-zip@stable
         with:
-          archive-name: tiamat
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ref: ${{ env.TAG }}
+
+      - name: Build tiamat.zip
+        run: git archive --format=zip --prefix=tiamat/ -o tiamat.zip "$TAG"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tiamat
+          path: tiamat.zip
+
+      - name: Attach zip to GitHub release
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" tiamat.zip --clobber
+          else
+            gh release create "$TAG" tiamat.zip --title "$TAG" --generate-notes --verify-tag
+          fi
