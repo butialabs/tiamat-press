@@ -3,7 +3,7 @@
  * Plugin Name:       Tiamat
  * Plugin URI:        https://github.com/butialabs/tiamat
  * Description:       Serves every image on the site through a Tiamat server: thumbnails, post content, srcset and the URLs page builders print.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.2
  * Requires PHP:      8.1
  * Requires CP:       2.0
@@ -23,7 +23,7 @@ namespace Tiamat;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const MIN_PHP = '8.1';
 const MIN_WP  = '6.2';
 const MIN_CP  = '2.0';
